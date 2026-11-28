@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bargain Ledger — Black Friday Deal Finder 2026</title>
+<meta name="description" content="37 Black Friday deals checked on 28 Nov 2026 across Amazon, Best Buy, Walmart and Target, with an honest verdict on each: true low, strong deal, solid deal or routine sale.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="masthead-kicker">Black Friday 2026 &middot; Deal Finder</div>
+    <h1 class="masthead-title">The Bargain <em>Ledger</em></h1>
+    <p class="masthead-sub">Every price read, re-checked and written down — so you can tell a real bargain from a routine sale.</p>
+    <div class="masthead-dateline">Friday 28 November 2026 &middot; Prices read <strong>06:30 UTC</strong> &middot; 4 stores &middot; 11 categories</div>
+  </header>
+
+  <section class="kpi-strip" id="kpi-strip" aria-label="Deal finder at a glance"></section>
+
+  <section class="integrity-strip" aria-label="Verification summary">
+    <span><span class="tick">&#10003;</span>37 of 37 deals verified</span>
+    <span><span class="tick">&#10003;</span>4 stores &middot; 11 categories</span>
+    <span><span class="tick">&#10003;</span>Checked 28 Nov 2026, 06:30 UTC</span>
+    <span><span class="tick">&#10003;</span>Discounts recomputed from sale vs usual</span>
+  </section>
+
+  <section class="filter-bar" aria-label="Search and filter deals">
+    <div class="filter-field filter-field-grow">
+      <label for="search">Search deals</label>
+      <input id="search" type="search" placeholder="Search 37 deals — try &ldquo;AirPods&rdquo; or &ldquo;TV&rdquo;" autocomplete="off">
+    </div>
+    <div class="filter-field">
+      <label for="category">Category</label>
+      <select id="category"></select>
+    </div>
+    <div class="filter-field">
+      <label for="store">Store</label>
+      <select id="store"></select>
+    </div>
+    <div class="filter-field">
+      <label for="min-discount">Minimum cut</label>
+      <select id="min-discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% or more</option>
+        <option value="40">40% or more</option>
+        <option value="50">50% or more</option>
+      </select>
+    </div>
+    <div class="filter-field">
+      <label for="sort">Sort by</label>
+      <select id="sort"></select>
+    </div>
+    <button class="reset-button" id="reset-filters" type="button">Reset</button>
+    <div class="deal-count" id="deal-count">37 of 37 deals</div>
+  </section>
+
+  <section class="deal-detail" id="deal-detail" hidden aria-label="Deal detail"></section>
+
+  <main class="table-wrap" id="deal-table" aria-label="Deals"></main>
+
+  <section class="section" id="compare">
+    <h2>Same product, two stores</h2>
+    <p class="section-intro">Where the same product is on sale at more than one store, the cheaper listing wins — no guesswork, just the two checked prices side by side.</p>
+    <div class="compare-grid">
+      <article class="compare-card">
+        <h3>Apple AirPods Pro 3</h3>
+        <div class="compare-prices">
+          <span class="compare-price compare-winner"><strong>$149</strong> at Amazon</span>
+          <span class="compare-price"><strong>$149.99</strong> at Target</span>
+        </div>
+        <p class="compare-note">Amazon beats Target by <strong>$0.99</strong> on the same earbuds. Both are true lows, checked 28 Nov 2026, 06:30 UTC.</p>
+      </article>
+      <article class="compare-card">
+        <h3>Apple MacBook Air M5 13-inch 16GB/512GB</h3>
+        <div class="compare-prices">
+          <span class="compare-price compare-winner"><strong>$999</strong> at Amazon</span>
+          <span class="compare-price"><strong>$1,049</strong> at Best Buy</span>
+        </div>
+        <p class="compare-note">Amazon lists it at $999 against $1,049 at Best Buy — a <strong>$50 gap</strong> on the same laptop. Amazon&rsquo;s price is the checked deal in the table above.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="method">
+    <h2>How we check</h2>
+    <p class="section-intro">A deal is only listed when a named source states the store and the price. Click any row for its full detail.</p>
+    <div class="method-grid">
+      <article class="method-card">
+        <h3>The check, step by step</h3>
+        <ol>
+          <li>Read the sale price and the usual price from the named deals source.</li>
+          <li>Recompute the discount from those two numbers — the percentage shown is the arithmetic, not the store&rsquo;s claim.</li>
+          <li>Record the check time (28 Nov 2026, 06:30 UTC) and the source on every deal.</li>
+          <li>Link out to the store&rsquo;s own search page for the exact product name, so the listing can be confirmed there.</li>
+        </ol>
+      </article>
+      <article class="method-card">
+        <h3>What the verdict means</h3>
+        <ul>
+          <li><strong>TRUE LOW</strong> — the source states an all-time low, the lowest on the listing, or a 365-day low.</li>
+          <li><strong>STRONG DEAL</strong> — 40% or more off, or $200+ saved, with no low-price note.</li>
+          <li><strong>SOLID DEAL</strong> — a 20–39% cut off the usual price.</li>
+          <li><strong>ROUTINE SALE</strong> — under 20%: a real saving, labelled honestly as a small cut.</li>
+        </ul>
+      </article>
+    </div>
+    <p class="honesty-note"><strong>What we did not do:</strong> every price on this page was read from the named source on 28 Nov 2026; discounts were recomputed from sale vs usual; <strong>no price history was invented</strong>. A verdict never claims a low the source did not state, and a routine sale is never dressed up as a bargain.</p>
+  </section>
+
+  <footer class="footer">
+    <p>Sources: 9to5Toys &middot; TradingView/Benzinga &middot; PC Guide &middot; Product Bible &middot; Koupon.ai — each deal names its own source.</p>
+    <p>All 37 deals checked 28 Nov 2026, 06:30 UTC. Prices can move; confirm the listing at the store before buying.</p>
+    <p>The Bargain Ledger — an independent deal finder, not affiliated with any store named here.</p>
+  </footer>
+
+</div>
+
+<script src="deals.js"></script>
+<script src="filters.js"></script>
+<script src="render.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
